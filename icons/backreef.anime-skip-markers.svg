@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Anime Skip Markers</title>
+  <rect width="64" height="64" rx="16" fill="#1e2433"/>
+  <g transform="translate(-1.64 0.03) scale(1.03971)"><path fill="#ffffff" d="M16 20.5a2 2 0 0 1 3.2-1.6l13.6 10.2a2 2 0 0 1 0 3.2L19.2 42.5a2 2 0 0 1-3.2-1.6V20.5Z"/><path fill="#38bdf8" d="M33 20.5a2 2 0 0 1 3.2-1.6l13.6 10.2a2 2 0 0 1 0 3.2L36.2 42.5a2 2 0 0 1-3.2-1.6V20.5Z"/></g>
+</svg>

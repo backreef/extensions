@@ -1,0 +1,1406 @@
+{
+  "publisher": "Backreef",
+  "releases": [
+    {
+      "pluginId": "backreef.anikoto",
+      "name": "Anikoto",
+      "version": "1.0.8",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anikoto-1.0.8.zip",
+      "digest": "c8dc50ff72b0fe21be2ed12f78144d8a2c4dd5a1c5758303e94bdf98bd347917",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Plays anime from Anikoto.",
+      "description": "Plays anime episodes from Anikoto.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anikoto.png"
+    },
+    {
+      "pluginId": "backreef.animetosho",
+      "name": "AnimeTosho",
+      "version": "1.0.7",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animetosho-1.0.7.zip",
+      "digest": "f5e1f93fa5638d84c1c1f883560c2a4f220f40d3e1cf18aa2def268389823574",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "AnimeTosho searches anime titles only.",
+      "description": "Finds anime torrents and NZBs on AnimeTosho.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "torrent",
+        "nzb"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animetosho.png"
+    },
+    {
+      "pluginId": "backreef.nyaa",
+      "name": "Nyaa",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.nyaa-1.0.1.zip",
+      "digest": "4f10b0a3bd94cbcd1dc138b44140551f9206d2386d130c64f9fde6487f63ee96",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Nyaa anime torrent search.",
+      "description": "Finds anime torrents on Nyaa.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.nyaa.png"
+    },
+    {
+      "pluginId": "backreef.nyaa-literature",
+      "name": "Nyaa literature",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.nyaa-literature-1.0.1.zip",
+      "digest": "d3e3eaf1208eeac87185dd064a4cea6c5d758912e701a4d8729e6a1a8f83464b",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Nyaa manga and book torrent search.",
+      "description": "Finds manga and book torrents on Nyaa.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "manga",
+        "novels",
+        "books",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.nyaa-literature.png"
+    },
+    {
+      "pluginId": "backreef.nyaa-music",
+      "name": "Nyaa music",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.nyaa-music-1.0.1.zip",
+      "digest": "2d51b65fb10bf7b19e71b6e104e2de8e2c8316918ef5714bf1fbfb799e9480e7",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Nyaa music torrent search.",
+      "description": "Finds music torrents on Nyaa, mostly Japanese releases in FLAC and MP3.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "music",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.nyaa-music.png"
+    },
+    {
+      "pluginId": "backreef.soulseek",
+      "name": "Soulseek",
+      "version": "1.0.6",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.soulseek-1.0.6.zip",
+      "digest": "e14b642c57f3fadd6f1753feb46beb8241c282b128e5e9340905ac5f7221c6b6",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Soulseek search and downloads through slskd.",
+      "description": "Finds albums shared on Soulseek and downloads them through your slskd app, often in FLAC.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "music"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.soulseek.svg"
+    },
+    {
+      "pluginId": "backreef.tokyotosho-music",
+      "name": "Tokyo Toshokan music",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.tokyotosho-music-1.0.2.zip",
+      "digest": "5a4a4a1016bfa5b1d53022e4e8153e8bbbd8af3d22beabeaa09168cb49dcdeb1",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Tokyo Toshokan music torrent search.",
+      "description": "Finds music torrents on Tokyo Toshokan, mostly Japanese releases in FLAC and MP3.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "music",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.tokyotosho-music.png"
+    },
+    {
+      "pluginId": "backreef.sukebei",
+      "name": "Sukebei",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.sukebei-1.0.2.zip",
+      "digest": "dae87dcc412f43b2760d21c2c33c80288d9681f17a04ca26c503b038da7681b2",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Sukebei adult torrent search.",
+      "description": "Finds adult anime and video torrents on Sukebei.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "adult",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.sukebei.png"
+    },
+    {
+      "pluginId": "backreef.thepiratebay",
+      "name": "The Pirate Bay",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.thepiratebay-1.0.2.zip",
+      "digest": "3226b37681098f45e15ddd75da98bbb3207e180844658012f93e24c91cead9ce",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Torrent search for every media kind.",
+      "description": "Finds torrents for every media kind on The Pirate Bay.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "movies",
+        "shows",
+        "books",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.thepiratebay.png"
+    },
+    {
+      "pluginId": "backreef.weebcentral",
+      "name": "WeebCentral",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.weebcentral-1.0.1.zip",
+      "digest": "ae22da5f2e95c78cacecc11c718a2995652e003848da3e0ca2b2decdf1c43496",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads manga chapters from WeebCentral.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.weebcentral.png"
+    },
+    {
+      "pluginId": "backreef.novelfire",
+      "name": "NovelFire",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.novelfire-1.0.1.zip",
+      "digest": "7a1a105f0b52ad29386bfa4f17aa091b44ae21902e1cbf87efb321c506884eae",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads light novel chapters from NovelFire.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "novels",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.novelfire.png"
+    },
+    {
+      "pluginId": "backreef.mangabuddy",
+      "name": "MangaBuddy",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangabuddy-1.0.2.zip",
+      "digest": "d26544c1c92938bd4ef59d1f440996485035b35a33b90611dac06f44139dface",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads manga chapters from MangaBuddy.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangabuddy.png"
+    },
+    {
+      "pluginId": "backreef.atsumaru",
+      "name": "Atsumaru",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.atsumaru-1.0.2.zip",
+      "digest": "fcecc857739287ea84baa74b5d61db91b246d68e7ad062c9e5f6d07dc38b0bc9",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads manga chapters from Atsumaru.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.atsumaru.png"
+    },
+    {
+      "pluginId": "backreef.mangapill",
+      "name": "Mangapill",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangapill-1.0.1.zip",
+      "digest": "415d382bf6b33589817a7b36ab286ecbd28836b298ec457204ebb79c1b8b442e",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads manga chapters from Mangapill.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangapill.png"
+    },
+    {
+      "pluginId": "backreef.mangakatana",
+      "name": "MangaKatana",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangakatana-1.0.2.zip",
+      "digest": "c6f35549fcb359d556b6025da1e5253d27499854bd28f70170a10cd6a1e43ef0",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads manga chapters from MangaKatana.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangakatana.png"
+    },
+    {
+      "pluginId": "backreef.mangafreak",
+      "name": "MangaFreak",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangafreak-1.0.2.zip",
+      "digest": "7463206588d1ae7040e1aa21433d40875b51959ca11bb52a4540197a9edf5a2f",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads manga chapters from MangaFreak.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangafreak.png"
+    },
+    {
+      "pluginId": "backreef.mangaunion",
+      "name": "MangaUnion",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangaunion-1.0.2.zip",
+      "digest": "ad9ba0f89f37e4335b1e2d2ea72f6bcd690292a403ddb710893b7123aa0a3cb8",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads Italian manga chapters from MangaUnion.",
+      "languages": [
+        "it"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangaunion.png"
+    },
+    {
+      "pluginId": "backreef.komiku",
+      "name": "Komiku",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.komiku-1.0.2.zip",
+      "digest": "85cf06b6678577217cb66b5f2a8640133f3f946ca31a199fc36277d71249d248",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads Indonesian manga chapters from Komiku.",
+      "languages": [
+        "id"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.komiku.png"
+    },
+    {
+      "pluginId": "backreef.fanfox",
+      "name": "FanFox",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.fanfox-1.0.2.zip",
+      "digest": "af542be2edbe6096244bddb6d23412c1031f95c8e5a691ae13ac87b53e9083ba",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads manga chapters from FanFox.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.fanfox.png"
+    },
+    {
+      "pluginId": "backreef.mangaflix",
+      "name": "MangaFlix",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangaflix-1.0.2.zip",
+      "digest": "b0c1b316ef451951356b5e672cb6b0d60fc0ab01a9026016a9fe03d779cb1bb8",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads Portuguese manga chapters from MangaFlix.",
+      "languages": [
+        "pt-BR"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangaflix.png"
+    },
+    {
+      "pluginId": "backreef.mangataro",
+      "name": "MangaTaro",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangataro-1.0.2.zip",
+      "digest": "91451e2f5d4625df09cdb685f2a093306a0f35df2084cc66d69f2297d5911ffa",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads manga chapters from MangaTaro.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangataro.png"
+    },
+    {
+      "pluginId": "backreef.subsplease",
+      "name": "SubsPlease",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.subsplease-1.0.2.zip",
+      "digest": "46721758093534e6c9ddd45f2862e65bebc5c953d8c38db240681587f39478e0",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of SubsPlease-Provider for Caye acquisition.",
+      "description": "Fetches anime episode torrents from SubsPlease.org.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.subsplease.png"
+    },
+    {
+      "pluginId": "backreef.seadex",
+      "name": "SeaDex",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.seadex-1.0.1.zip",
+      "digest": "27de2f55d9e4b2f0ac490e95647ce476ae3cb73cc27a349402489ab068ee7aca",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of seadex for Caye acquisition.",
+      "description": "SeaDex curated best-release torrent index.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.seadex.png"
+    },
+    {
+      "pluginId": "backreef.acg-rip",
+      "name": "ACG.RIP",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.acg-rip-1.0.2.zip",
+      "digest": "c3628a93099444960020094a935dd7e149c43a51e11604304fa05fdfb17f4b01",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of acg-rip-provider for Caye acquisition.",
+      "description": "Fetches anime torrents from acg.rip.",
+      "languages": [
+        "zh"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.acg-rip.png"
+    },
+    {
+      "pluginId": "backreef.anirena",
+      "name": "AniRena",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anirena-1.0.2.zip",
+      "digest": "9eaed0c66f34480b840196dd9ac5376e368375490e97eed410c4fbc8c159e0da",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of anirena for Caye acquisition.",
+      "description": "Fetches anime torrents from AniRena.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anirena.png"
+    },
+    {
+      "pluginId": "backreef.knaben",
+      "name": "Knaben",
+      "version": "1.1.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.knaben-1.1.1.zip",
+      "digest": "619b9491331a9364833d65eb9ce955bf41ff629d7b16b6b6ce2e4cba0444618e",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Adds Knaben music search for albums, tracks and artists.",
+      "description": "Knaben Database torrent provider for anime, series, movies and music.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "movies",
+        "shows",
+        "music",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.knaben.png"
+    },
+    {
+      "pluginId": "backreef.animegarden",
+      "name": "Anime Garden",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animegarden-1.0.2.zip",
+      "digest": "57100d6f1f615ded252b77cb828f8d2db42f3928b39ea10aecfc8236316c41bc",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of Anime-Garden for Caye acquisition.",
+      "description": "AnimeGarden Chinese-subtitled anime torrent search.",
+      "languages": [
+        "zh"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animegarden.png"
+    },
+    {
+      "pluginId": "backreef.mikan",
+      "name": "Mikan Project",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mikan-1.0.2.zip",
+      "digest": "103a9a451bf00f8a58704f61226f956113d43d8b1c01bbb65c8d0ad28c6707dd",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of mikan-project for Caye acquisition.",
+      "description": "Mikan Project Chinese-subtitled anime RSS torrent search.",
+      "languages": [
+        "zh"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mikan.png"
+    },
+    {
+      "pluginId": "backreef.archive-org",
+      "name": "Archive.org",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.archive-org-1.0.2.zip",
+      "digest": "746687ba082c3be06084fd5e7c71fb4935d4fe7cb0123079baf49ee5ff6bc597",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of archive-org for Caye acquisition.",
+      "description": "Anime torrents with HTTP web seeds from Internet Archive (archive.org).",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.archive-org.png"
+    },
+    {
+      "pluginId": "backreef.dkb",
+      "name": "DKB",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.dkb-1.0.2.zip",
+      "digest": "995b80feee8d2adaa7e1d82f58112fe7103e13538ef676002a74320ecbf46b86",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of dkb for Caye acquisition.",
+      "description": "DKB & Weeblets 1080p HEVC x265 releases from dkb.lowpolyfire.com.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.dkb.png"
+    },
+    {
+      "pluginId": "backreef.aniliberty",
+      "name": "AniLiberty",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.aniliberty-1.0.2.zip",
+      "digest": "9b1cfc0008b72f6d3738ba0f7a541bc1057b64bddda62c6f4ec7bf332dfa02e7",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Port of AniLiberty for Caye acquisition.",
+      "description": "Fetches Russian-dubbed anime torrents from AniLiberty API.",
+      "languages": [
+        "ru"
+      ],
+      "tags": [
+        "anime",
+        "torrent"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.aniliberty.png"
+    },
+    {
+      "pluginId": "backreef.kickassanime",
+      "name": "KickAssAnime",
+      "version": "1.0.10",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.kickassanime-1.0.10.zip",
+      "digest": "454b27d258265661cbd5728400383d82a66c724df676556a4068b419f0771229",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams anime episodes from KickAssAnime.",
+      "description": "Streams subbed and dubbed anime with soft subtitles from KickAssAnime.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.kickassanime.png"
+    },
+    {
+      "pluginId": "backreef.anitvplus",
+      "name": "AniTVPlus",
+      "version": "1.0.5",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anitvplus-1.0.5.zip",
+      "digest": "81d9bf664cd242ac4938a535073c0c668379ab4f51e47af6c4b7c1f9843ac73d",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams anime episodes from AniTVPlus.",
+      "description": "Streams anime episodes with subtitles from AniTVPlus.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anitvplus.png"
+    },
+    {
+      "pluginId": "backreef.animeheaven",
+      "name": "AnimeHeaven",
+      "version": "1.1.8",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animeheaven-1.1.8.zip",
+      "digest": "dde557e3670abb4841f89509379a032fa8ce124cf79006f8e055dfc63127b5ad",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams anime episodes from AnimeHeaven.",
+      "description": "Streams subbed anime episodes from AnimeHeaven.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animeheaven.png"
+    },
+    {
+      "pluginId": "backreef.animeav1",
+      "name": "AnimeAV1",
+      "version": "1.3.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animeav1-1.3.2.zip",
+      "digest": "c22cc4a3b8eef266bb0e7703f2fd2e35d6ce68c65d31cf49fab52477c04324b0",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams Spanish subbed and dubbed anime from AnimeAV1.",
+      "description": "Streams Spanish subbed and dubbed anime from AnimeAV1.",
+      "languages": [
+        "es"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animeav1.png"
+    },
+    {
+      "pluginId": "backreef.animetoast",
+      "name": "AnimeToast",
+      "version": "1.0.3",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animetoast-1.0.3.zip",
+      "digest": "401639c178f78f08afbc69967a57bd4839b3bee6baf3d7843c267319237bd6ec",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams German subbed and dubbed anime from AnimeToast.",
+      "description": "Streams German subbed and dubbed anime from AnimeToast.",
+      "languages": [
+        "de"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animetoast.png"
+    },
+    {
+      "pluginId": "backreef.animesaturn",
+      "name": "AnimeSaturn",
+      "version": "1.0.3",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animesaturn-1.0.3.zip",
+      "digest": "4c7bc9dfccd087a859fe348a166838e41792da352fe8638a84d9a81e78b41064",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams Italian subbed and dubbed anime from AnimeSaturn mirror.",
+      "description": "Streams Italian subbed and dubbed anime from AnimeSaturn mirror.",
+      "languages": [
+        "it"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animesaturn.png"
+    },
+    {
+      "pluginId": "backreef.mynimeku",
+      "name": "MyNimeKu",
+      "version": "1.4.3",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mynimeku-1.4.3.zip",
+      "digest": "42863a7eeac1a76c6e6acb7e88beb76630df4dbaec3943b8299e583d41254f9a",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams Indonesian subbed anime from MyNimeKu.",
+      "description": "Streams Indonesian subbed anime from MyNimeKu.",
+      "languages": [
+        "id"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mynimeku.png"
+    },
+    {
+      "pluginId": "backreef.animeunion",
+      "name": "AnimeUnion",
+      "version": "1.0.3",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animeunion-1.0.3.zip",
+      "digest": "8b6275de608565a124f11d2be0546551f3b0528b86da1ce522ae9c3e6120064d",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams Italian subbed and dubbed anime from AnimeUnion.",
+      "description": "Streams Italian subbed and dubbed anime from AnimeUnion.",
+      "languages": [
+        "it"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animeunion.png"
+    },
+    {
+      "pluginId": "backreef.animeunity",
+      "name": "AnimeUnity",
+      "version": "1.1.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animeunity-1.1.2.zip",
+      "digest": "32a4c5dd5227b82bdd4694bd08b0f0ed1f87804716dff76ab96e7afd95bd74b0",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams Italian subbed anime from AnimeUnity mirror.",
+      "description": "Streams Italian subbed anime from AnimeUnity mirror.",
+      "languages": [
+        "it"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animeunity.png"
+    },
+    {
+      "pluginId": "backreef.mangadex",
+      "name": "MangaDex",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangadex-1.0.1.zip",
+      "digest": "7dee363e90b604efb5f0362cb9b090cfb3d677bea7b722b99a85caa7e6c941b7",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads multilingual manga chapters from MangaDex.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangadex.png"
+    },
+    {
+      "pluginId": "backreef.mangafire",
+      "name": "MangaFire",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangafire-1.0.1.zip",
+      "digest": "33541fe05bb9b400b9d7bae22fc2e95eb0c4e931d1313a7c0ef37b940a263800",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads multilingual manga chapters from MangaFire.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangafire.png"
+    },
+    {
+      "pluginId": "backreef.mangaball",
+      "name": "MangaBall",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangaball-1.0.1.zip",
+      "digest": "2117092cfba59b6f5ccf6520a34195e054c7f80b5a78a77f28d85ad460a9121f",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads multilingual manga chapters from MangaBall.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangaball.png"
+    },
+    {
+      "pluginId": "backreef.mangas-origines",
+      "name": "Mangas Origines",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangas-origines-1.0.1.zip",
+      "digest": "05e316d2c4d584a1b2cd5cecc75e7d5cf9f43f2227bb0e48717b40ed021fb64d",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads French manga chapters from Mangas Origines.",
+      "languages": [
+        "fr"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangas-origines.png"
+    },
+    {
+      "pluginId": "backreef.nihonkuni",
+      "name": "NihonKuni",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.nihonkuni-1.0.1.zip",
+      "digest": "5854082a0880893ff9b96090ba62ac6fcb68d1b9b6d5de38de01e4c3b490f68c",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads Japanese raw manga chapters from NihonKuni.",
+      "languages": [
+        "ja"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.nihonkuni.png"
+    },
+    {
+      "pluginId": "backreef.mangalib",
+      "name": "MangaLib",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangalib-1.0.1.zip",
+      "digest": "77628ea828efe7cab5750d9ef46013562bb64b545893932ae769d9c1a33d0b53",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads Russian manga chapters from MangaLib.",
+      "languages": [
+        "ru"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangalib.png"
+    },
+    {
+      "pluginId": "backreef.zazaza",
+      "name": "ZazaZa",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.zazaza-1.0.1.zip",
+      "digest": "8c307890b7be437aa49949bfefc35ba57c1716fce09932bf6f997c96b4d7ccee",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads Russian manga chapters from ZazaZa.",
+      "languages": [
+        "ru"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.zazaza.png"
+    },
+    {
+      "pluginId": "backreef.mynimekumanga",
+      "name": "MyNimeKu (Manga)",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mynimekumanga-1.0.1.zip",
+      "digest": "1abfeb54f63f211f2519bd94d5adefb85aa1f0871852e0c0bffae4e0ad8ead35",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads Indonesian manga chapters from MyNimeKu.",
+      "languages": [
+        "id"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mynimekumanga.png"
+    },
+    {
+      "pluginId": "backreef.kuramanga",
+      "name": "KuraManga",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.kuramanga-1.0.1.zip",
+      "digest": "5526074a35503ff52bb11bf712f69b6043b11ec0760ff7d199805b100df9b2e7",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "",
+      "description": "Reads English manhwa and manga chapters from KuraManga.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "manga",
+        "reader"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.kuramanga.png"
+    },
+    {
+      "pluginId": "backreef.anime-sama",
+      "name": "Anime-Sama",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anime-sama-1.0.1.zip",
+      "digest": "86eb84cc4c4dbfae5d962df80b0bde86930ec4178f7d784d6ba7b72c2b4e818d",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams French subbed and dubbed anime from Anime-Sama.",
+      "description": "Streams French subbed and dubbed anime from Anime-Sama.",
+      "languages": [
+        "fr"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anime-sama.png"
+    },
+    {
+      "pluginId": "backreef.french-stream",
+      "name": "French Stream",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.french-stream-1.0.1.zip",
+      "digest": "b5910c57d9d433f22a8a39d1164b641f1394d3681d6507d825d47968bd32af6b",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams French and VOSTFR movies and TV shows from French Stream.",
+      "description": "Streams French and VOSTFR movies and TV shows from French Stream.",
+      "languages": [
+        "fr"
+      ],
+      "tags": [
+        "movies",
+        "shows",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.french-stream.png"
+    },
+    {
+      "pluginId": "backreef.anistar",
+      "name": "AniStar",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anistar-1.0.1.zip",
+      "digest": "105704fa624a2fd6c01f90ef9c274fad084bcc0650024fbfc8d761ff8b3d71b0",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams Russian dubbed anime from AniStar.",
+      "description": "Streams Russian dubbed anime from AniStar.",
+      "languages": [
+        "ru"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anistar.png"
+    },
+    {
+      "pluginId": "backreef.rareanime",
+      "name": "RareAnime",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.rareanime-1.0.1.zip",
+      "digest": "78e65a23b9d11132f4ba2c87b8f5fa40b8b0691b94f6e9a355c52e305cb14a27",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams Indian-dubbed and English anime from RareAnime.",
+      "description": "Streams Hindi, Tamil, Telugu, Malayalam, Bengali, and English dubbed anime from RareAnime.",
+      "languages": [
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "bn",
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.rareanime.png"
+    },
+    {
+      "pluginId": "backreef.donghuastream",
+      "name": "DonghuaStream",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.donghuastream-1.0.1.zip",
+      "digest": "3b3d6a51a946385b91c705bac2220f67d6ae1b3c56cca64aaab05427a6488c3b",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams Chinese donghua from DonghuaStream.",
+      "description": "Streams Chinese donghua with English and Chinese subtitles from DonghuaStream.",
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.donghuastream.png"
+    },
+    {
+      "pluginId": "backreef.anizone",
+      "name": "AniZone",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anizone-1.0.1.zip",
+      "digest": "4b965ef78585e848e22ed8ec8d1fccbadd49a2c87d9b5e63e1d9df6f97b053b7",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams subbed and dubbed anime from AniZone.",
+      "description": "Streams subbed and dubbed anime with multi-language subtitles from AniZone.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anizone.png"
+    },
+    {
+      "pluginId": "backreef.shonen",
+      "name": "Shonen",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.shonen-1.0.1.zip",
+      "digest": "fd6cf246f3963c1f8a4a993cc538523bae054a1553a1fc95a2f74d10d36b5d30",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams subbed anime from Shonen.",
+      "description": "Streams subbed anime with multi-language subtitles from Shonen.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.shonen.png"
+    },
+    {
+      "pluginId": "backreef.zokoanime",
+      "name": "ZokoAnime",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.zokoanime-1.0.1.zip",
+      "digest": "526acd5fa0b20a229e8e439fa4191664de32e32468acec1dc4d994dceebf15ab",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams subbed and dubbed anime from ZokoAnime.",
+      "description": "Streams subbed and dubbed anime with multi-language subtitles from ZokoAnime.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.zokoanime.png"
+    },
+    {
+      "pluginId": "backreef.anipm",
+      "name": "AniPM",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anipm-1.0.1.zip",
+      "digest": "e7f1610db415c74a02105d8c25b82019c98a47a4c3e8404df809767702deb040",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams subbed and dubbed anime from AniPM.",
+      "description": "Streams subbed and dubbed anime from AniPM.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anipm.png"
+    },
+    {
+      "pluginId": "backreef.mkissa",
+      "name": "MKissa",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mkissa-1.0.1.zip",
+      "digest": "cd809a6f27b287cf707a732428fe8ce574b80523be8a12a9baa8fb4c10c6a5f4",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams subbed and dubbed anime from MKissa.",
+      "description": "Streams subbed and dubbed anime from MKissa.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mkissa.png"
+    },
+    {
+      "pluginId": "backreef.animex",
+      "name": "AnimeX",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animex-1.0.1.zip",
+      "digest": "03a0106af08ffd05c424cf920b3a29e07f0bbace984dcee374a0b9b094ad04b6",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams subbed and dubbed anime from AnimeX.",
+      "description": "Streams subbed and dubbed anime with subtitles from AnimeX.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animex.png"
+    },
+    {
+      "pluginId": "backreef.animotvslash",
+      "name": "AnimoTVSlash",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.animotvslash-1.0.1.zip",
+      "digest": "a033054d9e97996a4ccbf59166f5fddef6b10136fd3b42108565b3a53d26e014",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Streams subbed anime from AnimoTVSlash.",
+      "description": "Streams subbed anime from AnimoTVSlash.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime",
+        "stream"
+      ],
+      "capabilities": [
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.animotvslash.png"
+    },
+    {
+      "pluginId": "backreef.anime-skip-markers",
+      "name": "Anime Skip Markers",
+      "version": "1.0.1",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anime-skip-markers-1.0.1.zip",
+      "digest": "fe7468a582b90bb63081b7982b8983d0fd4f1e94b5b92086d7706e3c60bb8441",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Adds intro, recap and credits skip markers to anime episodes from AniSkip, AnimeKai, IntroDB and TheIntroDB.",
+      "description": "Adds intro, recap and credits skip markers to anime episodes from AniSkip, AnimeKai, IntroDB and TheIntroDB.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime"
+      ],
+      "capabilities": [
+        "tool"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anime-skip-markers.svg"
+    },
+    {
+      "pluginId": "backreef.anime-filler",
+      "name": "Anime Filler",
+      "version": "1.1.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anime-filler-1.1.2.zip",
+      "digest": "d0eb5dabf2174b5d3ae70540f12d18f65de9b8c4ddec93409c252a28182bb3b3",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "Marks anime filler episodes from Anime Filler List.",
+      "description": "Marks anime filler episodes from Anime Filler List on episode lists and cards, so you can spot and skip them.",
+      "languages": [
+        "en"
+      ],
+      "tags": [
+        "anime"
+      ],
+      "capabilities": [
+        "metadata",
+        "integration"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anime-filler.svg"
+    }
+  ]
+}
