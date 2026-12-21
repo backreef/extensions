@@ -494,9 +494,9 @@
     {
       "pluginId": "backreef.seadex",
       "name": "SeaDex",
-      "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.seadex-1.0.1.zip",
-      "digest": "27de2f55d9e4b2f0ac490e95647ce476ae3cb73cc27a349402489ab068ee7aca",
+      "version": "1.0.3",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.seadex-1.0.3.zip",
+      "digest": "275644a9ce2b4b36a72012b29696ca8a35f96f873f6b39ec20095fa27c620d2d",
       "publisher": "Backreef",
       "sdk": "^1.0.0",
       "notes": "Port of seadex for Caye acquisition.",
