@@ -1401,6 +1401,29 @@
         "integration"
       ],
       "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.anime-filler.svg"
+    },
+    {
+      "pluginId": "backreef.yt-music",
+      "name": "YouTube Music",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.yt-music-1.0.0.zip",
+      "digest": "0ac710c4318989ea0b39e96becb2e4fac6cd59060ed1ff915841942245ab21a6",
+      "publisher": "Backreef",
+      "sdk": "^1.0.0",
+      "notes": "YouTube Music metadata and yt-dlp audio streaming.",
+      "description": "Finds artists, albums and tracks on YouTube Music and streams audio through yt-dlp.",
+      "languages": [
+        "mul"
+      ],
+      "tags": [
+        "music",
+        "stream"
+      ],
+      "capabilities": [
+        "metadata",
+        "source"
+      ],
+      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.yt-music.svg"
     }
   ]
 }
