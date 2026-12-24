@@ -1091,9 +1091,9 @@
     {
       "pluginId": "backreef.anime-sama",
       "name": "Anime-Sama",
-      "version": "1.0.1",
-      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anime-sama-1.0.1.zip",
-      "digest": "86eb84cc4c4dbfae5d962df80b0bde86930ec4178f7d784d6ba7b72c2b4e818d",
+      "version": "1.0.2",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.anime-sama-1.0.2.zip",
+      "digest": "1a6596a1328b917e390d03deb5368738854c29eba2758277ed8ac6d7ac254e2a",
       "publisher": "Backreef",
       "sdk": "^1.0.0",
       "notes": "Streams French subbed and dubbed anime from Anime-Sama.",
