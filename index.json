@@ -274,9 +274,9 @@
     {
       "pluginId": "backreef.atsumaru",
       "name": "Atsumaru",
-      "version": "1.0.3",
-      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.atsumaru-1.0.3.zip",
-      "digest": "4ae8293e753a7d02baba4367bdee874e84c07efcfe0aabc138f9d542e372a49b",
+      "version": "1.0.4",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.atsumaru-1.0.4.zip",
+      "digest": "579ee88bb048c3dcba8146d2631b8841d907a951ba73ea2a2e276328014c0bc7",
       "publisher": "Backreef",
       "sdk": "^1.0.0",
       "notes": "",
