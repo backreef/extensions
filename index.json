@@ -252,9 +252,9 @@
     {
       "pluginId": "backreef.mangabuddy",
       "name": "MangaBuddy",
-      "version": "1.0.3",
-      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangabuddy-1.0.3.zip",
-      "digest": "4e1ce8be789950606bad71356637814026ae839307dc6dc660dce641c4936770",
+      "version": "1.0.4",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangabuddy-1.0.4.zip",
+      "digest": "2ac959f2dcf51a3ce40bee04f510535ab9250de0c40117995afaf4313499b242",
       "publisher": "Backreef",
       "sdk": "^1.0.0",
       "notes": "",
@@ -384,9 +384,9 @@
     {
       "pluginId": "backreef.komiku",
       "name": "Komiku",
-      "version": "1.0.3",
-      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.komiku-1.0.3.zip",
-      "digest": "d879be4b74bec093762a7dbdf8a0a1eae814fb308363f54e7ef156eb51761231",
+      "version": "1.0.4",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.komiku-1.0.4.zip",
+      "digest": "be34212572a2b1d4a7d6b0b334b2eb02d11b7e25b3883bfd23f21ee69d279304",
       "publisher": "Backreef",
       "sdk": "^1.0.0",
       "notes": "",
@@ -406,9 +406,9 @@
     {
       "pluginId": "backreef.fanfox",
       "name": "FanFox",
-      "version": "1.0.3",
-      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.fanfox-1.0.3.zip",
-      "digest": "400f2248f09166a7444253a3a24aeca2f9a9ce1e8b9e9204ef198e2d454ad49e",
+      "version": "1.0.4",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.fanfox-1.0.4.zip",
+      "digest": "bacafd4c5e943fee5f64dde87fb68006798f3eba691f3f960a3490cff3f8df5d",
       "publisher": "Backreef",
       "sdk": "^1.0.0",
       "notes": "",
@@ -913,28 +913,6 @@
       "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangadex.png"
     },
     {
-      "pluginId": "backreef.mangafire",
-      "name": "MangaFire",
-      "version": "1.0.2",
-      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.mangafire-1.0.2.zip",
-      "digest": "1a390f46956b3a99e1b39fb61d0a6fb9caa83736288dfa54f3822d914332873e",
-      "publisher": "Backreef",
-      "sdk": "^1.0.0",
-      "notes": "",
-      "description": "Reads multilingual manga chapters from MangaFire.",
-      "languages": [
-        "mul"
-      ],
-      "tags": [
-        "manga",
-        "reader"
-      ],
-      "capabilities": [
-        "source"
-      ],
-      "icon": "https://raw.githubusercontent.com/backreef/extensions/main/icons/backreef.mangafire.png"
-    },
-    {
       "pluginId": "backreef.mangaball",
       "name": "MangaBall",
       "version": "1.0.2",
@@ -981,9 +959,9 @@
     {
       "pluginId": "backreef.nihonkuni",
       "name": "NihonKuni",
-      "version": "1.0.2",
-      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.nihonkuni-1.0.2.zip",
-      "digest": "c28114616dd56d15b8cce69583e25ac6d287ed5bfeb29112807ded7404e5ee25",
+      "version": "1.0.3",
+      "url": "https://raw.githubusercontent.com/backreef/extensions/main/zips/backreef.nihonkuni-1.0.3.zip",
+      "digest": "81a3c6455bf9d8744b27fa69496cc915eef6cbfcdf806cf37a1dfbf08e82172b",
       "publisher": "Backreef",
       "sdk": "^1.0.0",
       "notes": "",
